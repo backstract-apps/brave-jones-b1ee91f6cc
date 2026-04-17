@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: brave-jones-b1ee91f6cc-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: brave-jones-b1ee91f6cc
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
